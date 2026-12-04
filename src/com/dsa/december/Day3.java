@@ -23,6 +23,36 @@ public class Day3 {
 
     }
 
+    public static int countPairs(int[] arr, int target){
+        HashMap <Integer, Integer> map = new HashMap<>();
+        int count = 0;
+        for(int i=0; i<arr.length; i++){
+            int need = target - arr[i];
+            if(map.containsKey(need)){
+                count += map.get(need);
+
+            }
+                map.put(arr[i], map.getOrDefault(arr[i],0)+1);
+        }
+        return count;
+    }
+
+    // Fixed Size Sliding Window
+
+    public static int maxSumSubarray(int[] arr, int size){
+        int sum = 0;
+        for(int i=0; i<size; i++){
+            sum += arr[i];
+        }
+        int max = sum;
+        for(int i=size; i<arr.length; i++){
+            sum -= arr[i-size];
+            sum += arr[i];
+            max = Math.max(sum , max);
+        }
+        return max;
+    }
+
     public static void main(String[] args) {
 
     }
