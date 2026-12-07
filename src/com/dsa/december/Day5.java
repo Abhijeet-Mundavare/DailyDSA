@@ -59,7 +59,7 @@ public class Day5 {
         return -1;
     }
 
-    static void main(String[] args) {
+    public static void main(String[] args) {
 
     }
 }
