@@ -1,6 +1,6 @@
 package com.dsa.december;
 
-public class Day6 {
+public class Day7 {
 
     public static void main(String[] args) {
 
