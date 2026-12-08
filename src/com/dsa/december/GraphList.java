@@ -2,6 +2,8 @@ package com.dsa.december;
 
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.LinkedList;
+import java.util.Queue;
 
 
 public class GraphList {
@@ -31,6 +33,26 @@ public class GraphList {
             return true;
 
         return false;
+    }
+
+    public void bfs(int start) {
+        Queue<Integer> q1 = new LinkedList<>();
+        boolean[] visited = new boolean[5];
+
+        q1.offer(start);
+        visited[start] = true;
+
+        while(!q1.isEmpty()) {
+            int current = q1.poll();
+            System.out.println(current + " ");
+
+            for(int neighbour : graph.get(current)) {
+                if(visited[neighbour] == false) {
+                    visited[neighbour] = true;
+                    q1.offer(neighbour);
+                }
+            }
+        }
     }
 
     public static void main(String[] args) {
