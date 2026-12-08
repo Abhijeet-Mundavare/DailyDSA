@@ -34,12 +34,12 @@ public class GraphList {
     }
 
     public static void main(String[] args) {
-        GraphList g = new GraphList();
-        g.addEdge(0, 1);
-        g.addEdge(0, 2);
-        g.addEdge(1, 3);
-        g.addEdge(2, 4);
+        GraphList graphList = new GraphList();
+        graphList.addEdge(0, 1);
+        graphList.addEdge(0, 2);
+        graphList.addEdge(1, 3);
+        graphList.addEdge(2, 4);
 
-        g.display();
+        graphList.display();
     }
 }
