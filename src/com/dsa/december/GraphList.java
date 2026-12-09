@@ -44,7 +44,7 @@ public class GraphList {
 
         while(!q1.isEmpty()) {
             int current = q1.poll();
-            System.out.println(current + " ");
+            System.out.print(current + " ");
 
             for(int neighbour : graph.get(current)) {
                 if(visited[neighbour] == false) {
@@ -57,11 +57,12 @@ public class GraphList {
 
     public static void main(String[] args) {
         GraphList g = new GraphList();
+
         g.addEdge(0, 1);
         g.addEdge(0, 2);
         g.addEdge(1, 3);
         g.addEdge(2, 4);
 
-        g.display();
+        g.bfs(0);
     }
 }
