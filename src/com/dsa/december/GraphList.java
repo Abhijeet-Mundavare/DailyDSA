@@ -7,10 +7,11 @@ import java.util.Queue;
 
 
 public class GraphList {
-    int vertices = 5;
+    int vertices;
     ArrayList<ArrayList<Integer>> graph = new ArrayList<>();
 
-    GraphList(){
+    GraphList(int vertices){
+        this.vertices = vertices;
         for(int i=0; i< vertices; i++){
             graph.add(new ArrayList<>());
         }
@@ -56,7 +57,7 @@ public class GraphList {
     }
 
     public static void main(String[] args) {
-        GraphList g = new GraphList();
+        GraphList g = new GraphList(5);
 
         g.addEdge(0, 1);
         g.addEdge(0, 2);
