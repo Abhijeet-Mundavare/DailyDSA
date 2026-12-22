@@ -9,17 +9,8 @@ public class Dog extends Animal{
     }
 
     public void setColor(String color) {
+
         this.color = color;
     }
 
-    public static void main(String[] args) {
-        Dog d1 = new Dog();
-        d1.age = 3;
-        d1.name = "abc";
-
-
-
-        d1.run();
-
-    }
 }
