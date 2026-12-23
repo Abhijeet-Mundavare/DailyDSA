@@ -1,9 +1,6 @@
 package com.javaExam;
 
-import java.io.FileOutputStream;
-import java.io.IOException;
-import java.io.ObjectOutputStream;
-import java.io.Serializable;
+import java.io.*;
 
 class StudentSer implements Serializable {
     int id;
@@ -22,7 +19,10 @@ public class Serilization1 {
         try{
             ObjectOutputStream out = new ObjectOutputStream( new FileOutputStream("studentser.txt"));
             out.writeObject(s1);
-        }catch (IOException e){
+
+            ObjectInputStream in = new ObjectInputStream(new FileInputStream("studentser.txt"));
+            Student s2 = (Student) in.readObject();
+        }catch (Exception e){
             System.out.println(e);
         }
     }
